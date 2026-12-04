@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+/input/
+/data/
+/runs/
+/results/
+/test_full_image/
+/archive/
+*.log
+*.tmp
+*.pt
+!/weights/pixel4x_5000.pt
